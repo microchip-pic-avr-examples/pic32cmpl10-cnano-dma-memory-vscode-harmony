@@ -1,0 +1,13 @@
+set(DEPENDENT_MP_BIN2HEXpic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5 "c:/Program Files/Microchip/xc32/v5.00/bin/xc32-bin2hex.exe")
+set(DEPENDENT_DEPENDENT_TARGET_ELFpic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5 ${CMAKE_CURRENT_LIST_DIR}/../../../../out/pic32cmpl10-cnano-dma-memory-vscode-harmony/default.elf)
+set(DEPENDENT_TARGET_DIRpic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5 ${CMAKE_CURRENT_LIST_DIR}/../../../../out/pic32cmpl10-cnano-dma-memory-vscode-harmony)
+set(DEPENDENT_BYPRODUCTSpic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5 ${DEPENDENT_TARGET_DIRpic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5}/${sourceFileNamepic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5}.c)
+add_custom_command(
+    OUTPUT ${DEPENDENT_TARGET_DIRpic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5}/${sourceFileNamepic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5}.c
+    COMMAND ${DEPENDENT_MP_BIN2HEXpic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5} --image ${DEPENDENT_DEPENDENT_TARGET_ELFpic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5} --image-generated-c ${sourceFileNamepic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5}.c --image-generated-h ${sourceFileNamepic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5}.h --image-copy-mode ${modepic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5} --image-offset ${addresspic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5} 
+    WORKING_DIRECTORY ${DEPENDENT_TARGET_DIRpic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5}
+    DEPENDS ${DEPENDENT_DEPENDENT_TARGET_ELFpic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5})
+add_custom_target(
+    dependent_produced_source_artifactpic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5 
+    DEPENDS ${DEPENDENT_TARGET_DIRpic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5}/${sourceFileNamepic32cmpl10_cnano_dma_memory_vscode_harmony_default_QzIVBIC5}.c
+    )
